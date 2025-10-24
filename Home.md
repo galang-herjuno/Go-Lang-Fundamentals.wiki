@@ -1,1 +1,1 @@
-# Welcome to the Go-Lang-Fundamentals wiki!
+# About Go Lang
