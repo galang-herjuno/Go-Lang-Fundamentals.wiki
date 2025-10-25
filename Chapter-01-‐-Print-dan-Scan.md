@@ -11,14 +11,19 @@ sebanyak 2 kali, maka akan menjadi
 
 > `Hello WorldHello World`
 
+
 Oleh karena itu, diperlukan perintah untuk membuat baris baru dengan cara 
 `fmt.Println("Hello World)` Karenda dengan adanya **Println** maka karakter atau angka selanjutnya akan dicetak di baris baru
+terdapat alternatif, yaitu menggunakan **\n** pada akhir string, misalnya `fmt.Print("Hello World \n")
 
 Jika saya menggunakan `fmt.Println("Hello World)` sebanyak 2 kali, maka hasilnya akan menjadi 
 > `Hello World`
 
 > `Hello World`
 
-Jadi, setelah mencetak karakter, maka akan otomatis dicetak dibawahnya 
+Jadi, setelah mencetak karakter, maka akan otomatis dicetak dibawahnya
 
-Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.Printf("Hello World %d",{Nama Variable})
+Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.Printf("Hello World %d",Nama_Variable)`
+
+Variable memiliki beberapa tipe data, diantaranya adalah **Bilangan Bulat, Bilangan desimal, Karakter dan True or False**
+Untuk menampilkan **string**, anda dapat mengubah `%d` menjadi `%s`
