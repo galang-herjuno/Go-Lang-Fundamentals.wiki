@@ -26,4 +26,6 @@ Jadi, setelah mencetak karakter, maka akan otomatis dicetak dibawahnya
 Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.Printf("Hello World %d",Nama_Variable)`
 
 Variable memiliki beberapa tipe data, diantaranya adalah **Bilangan Bulat, Bilangan desimal, Karakter dan True or False**
-Untuk menampilkan **string**, anda dapat mengubah `%d` menjadi `%s`
+Untuk menampilkan **string**, anda dapat menggunakan `%s`
+Untuk menampilkan **Bilangan Bulat**, anda dapat menggunakan `%d`
+Untuk menampilkan **Bilangan Desimal**, anda dapat menggunakan `%f` anda dapat membatasi berapa banyak di belakang koma, misalnya saya ingin membatasi hanya ada 2 angka dibelakang koma, maka saya dapat menulis `%.2f`.
