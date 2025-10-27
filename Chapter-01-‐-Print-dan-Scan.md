@@ -23,11 +23,10 @@ Jika saya menggunakan `fmt.Println("Hello World)` sebanyak 2 kali, maka hasilnya
 
 Jadi, setelah mencetak karakter, maka akan otomatis dicetak dibawahnya
 
-Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.Printf("Hello World %d",Nama_Variable)`
-
-Variable memiliki beberapa tipe data, diantaranya adalah **Bilangan Bulat, Bilangan desimal, Karakter dan True or False**
-Untuk menampilkan **string**, anda dapat menggunakan `%s`
-Untuk menampilkan **Bilangan Bulat**, anda dapat menggunakan `%d`
+Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.Printf("Hello World %d",Nama_Variable)`<br>
+<br>Variable memiliki beberapa tipe data, diantaranya adalah **Bilangan Bulat, Bilangan desimal, Karakter dan True or False**
+<br>Untuk menampilkan **string**, anda dapat menggunakan `%s`<br>
+Untuk menampilkan **Bilangan Bulat**, anda dapat menggunakan `%d`<br>
 Untuk menampilkan **Bilangan Desimal**, anda dapat menggunakan `%f` anda dapat membatasi berapa banyak di belakang koma, misalnya saya ingin membatasi hanya ada 2 angka dibelakang koma, maka saya dapat menulis `%.2f`.
 
 ***
