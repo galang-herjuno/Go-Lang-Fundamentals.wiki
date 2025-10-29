@@ -1,4 +1,4 @@
-## Print
+## fmt.Print("")
 Print berfungsi untuk mencetak simbol, angka maupun karakter
 
 Pada bahasa Go lang, print dapat dilakukan dengan :
@@ -9,8 +9,7 @@ Namun, jika saya lakukan
 
 sebanyak 2 kali, maka akan menjadi
 
-> `Hello WorldHello World`
-
+> `Hello WorldHello World`<br>
 
 Oleh karena itu, diperlukan perintah untuk membuat baris baru dengan cara 
 `fmt.Println("Hello World)` Karenda dengan adanya **Println** maka karakter atau angka selanjutnya akan dicetak di baris baru
@@ -24,13 +23,18 @@ Jika saya menggunakan `fmt.Println("Hello World)` sebanyak 2 kali, maka hasilnya
 Jadi, setelah mencetak karakter, maka akan otomatis dicetak dibawahnya
 
 Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.Printf("Hello World %d",Nama_Variable)`<br>
-<br>Variable memiliki beberapa tipe data, diantaranya adalah **Bilangan Bulat, Bilangan desimal, Karakter dan True or False**
-<br>Untuk menampilkan **string**, anda dapat menggunakan `%s`<br>
-Untuk menampilkan **Bilangan Bulat**, anda dapat menggunakan `%d`<br>
-Untuk menampilkan **Bilangan Desimal**, anda dapat menggunakan `%f` anda dapat membatasi berapa banyak di belakang koma, misalnya saya ingin membatasi hanya ada 2 angka dibelakang koma, maka saya dapat menulis `%.2f`.
+<br>Variable memiliki beberapa tipe data, diantaranya adalah **Bilangan Bulat, Bilangan desimal, Karakter dan True or False**<br>
 
 ***
 
-## Scan  
+
+## Jenis karakter untuk menampilkan tipe data
+`%s` Untuk menampilkan tipe data **String**<br>
+`%d` Untuk menampilkan tipe data **Integer**<br>
+`%f` Untuk menampilkan tipe data **Float** (bilangan desimal)<br>
+`%.2f` Untuk menampilkan tipe data **Float** dengan batas 2 digit dibelakang koma<br>
+***
+
+## fmt.Scan("")  
 Scan adalah perintah di dalam pemrograman untuk mengambil data yang di input oleh _user_, data yang di input oleh _user_ diantaranya adalah integer, float, boolean dan string<br>
 test
