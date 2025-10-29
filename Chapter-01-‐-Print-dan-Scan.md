@@ -28,7 +28,7 @@ Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.
 ***
 
 
-## Jenis karakter untuk menampilkan tipe data
+### Jenis karakter untuk menampilkan tipe data
 `%s` Untuk menampilkan tipe data **String**<br>
 `%d` Untuk menampilkan tipe data **Integer**<br>
 `%f` Untuk menampilkan tipe data **Float** (bilangan desimal)<br>
