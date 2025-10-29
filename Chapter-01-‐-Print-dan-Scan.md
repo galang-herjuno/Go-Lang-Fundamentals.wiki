@@ -1,4 +1,4 @@
-## fmt.Print("")
+## Print
 Print berfungsi untuk mencetak simbol, angka maupun karakter
 
 Pada bahasa Go lang, print dapat dilakukan dengan :
@@ -35,6 +35,11 @@ Untuk mencetak angka yang berada di dalam variable, kita perlu menggunakan `fmt.
 `%.2f` Untuk menampilkan tipe data **Float** dengan batas 2 digit dibelakang koma<br>
 ***
 
-## fmt.Scan("")  
+## Scan
 Scan adalah perintah di dalam pemrograman untuk mengambil data yang di input oleh _user_, data yang di input oleh _user_ diantaranya adalah integer, float, boolean dan string<br>
-test
+
+Pada kasus ini, saya meminta inputan dari user
+```Go
+var a int
+fmt.Scan(&a)
+fmt.Print(a)
